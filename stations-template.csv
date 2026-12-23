@@ -1,0 +1,109 @@
+﻿station_id,line,sequence,station_name,latitude,longitude
+T1_1,T1,1,Lissasfa,33.5350,-7.6701
+T1_2,T1,2,Al Laymoun,33.5401,-7.6664
+T1_3,T1,3,Facultés,33.5459,-7.6572
+T1_4,T1,4,Gare de Casa-Sud,33.5420,-7.6506
+T1_5,T1,5,Zénith,33.5408,-7.6428
+T1_6,T1,6,Technopark,,
+T1_7,T1,7,Panoramique,,
+T1_8,T1,8,Gare de l'Oasis,33.5542,-7.6312
+T1_9,T1,9,Mekka,33.5578,-7.6298
+T1_10,T1,10,Bachkou,33.5652,-7.6268
+T1_11,T1,11,Abdelmoumen,,
+T1_12,T1,12,Faculté de Médecine,33.5749,-7.6258
+T1_13,T1,13,Les Hôpitaux,33.5800,-7.6248
+T1_14,T1,14,Avenue Hassan II,33.5841,-7.6231
+T1_15,T1,15,Place Mohammed V,33.5896,-7.6200
+T1_16,T1,16,Place des Nations-Unies,33.5951,-7.6181
+T1_17,T1,17,Marché Central,33.5946,-7.6126
+T1_18,T1,18,Mohammed Diouri,33.5937,-7.6078
+T1_19,T1,19,La Résistance,33.5935,-7.6032
+T1_20,T1,20,Place Al Yassir,33.5929,-7.5969
+T1_21,T1,21,Gare de Casa-Voyageurs,33.5903,-7.5920
+T1_22,T1,22,Bahmad,,
+T1_23,T1,23,Anciens Abattoirs,33.5910,-7.5786
+T1_24,T1,24,Grande Ceinture,33.5904,-7.5738
+T1_25,T1,25,Ali Yata,33.5915,-7.5700
+T1_26,T1,26,Achouhada,33.5885,-7.5677
+T1_27,T1,27,Hay Mohammadi,33.5856,-7.5668
+T1_28,T1,28,Ibn Tachfine,33.5808,-7.5634
+T1_29,T1,29,Hay Raja,33.5767,-7.5485
+T1_30,T1,30,Forces Auxiliaires,33.5747,-7.5395
+T1_31,T1,31,Okba Ibnou Nafia,33.5729,-7.5326
+T1_32,T1,32,Attacharouk,33.5724,-7.5242
+T1_33,T1,33,Hôpital Sidi Moumen,33.5766,-7.5177
+T1_34,T1,34,Mohammed Zefzaf,33.5823,-7.5087
+T1_35,T1,35,Nassim,33.5849,-7.5047
+T1_36,T1,36,Sidi Moumen,33.5870,-7.5015
+T2_1,T2,1,Aïn Diab,,
+T2_2,T2,2,Littoral,,
+T2_3,T2,3,Hay Hassani,33.5766,-7.6730
+T2_4,T2,4,Sidi Abderrahmane,33.5720,-7.6694
+T2_5,T2,5,Cité de l'Air,33.5682,-7.6642
+T2_6,T2,6,Abdellah Ben Cherif,,
+T2_7,T2,7,Place Financière,,
+T2_8,T2,8,Anfa Park,,
+T2_9,T2,9,Anfa Clubs,33.5613,-7.6530
+T2_10,T2,10,Beauséjour,33.5643,-7.6479
+T2_11,T2,11,Ghandi,,
+T2_12,T2,12,Riviera,,
+T2_13,T2,13,Derb Ghalef,,
+T2_14,T2,14,Anoual,,
+T2_15,T2,15,L'Hermitage,,
+T2_16,T2,16,2 Mars,,
+T2_17,T2,17,El Fida,,
+T2_18,T2,18,Place Sraghna,,
+T2_19,T2,19,Derb Sultan,,
+T2_20,T2,20,Hay El Farah,,
+T2_21,T2,21,Derb Milan,,
+T2_22,T2,22,Cimetière Achouhada,,
+T2_23,T2,23,Hay Adil,,
+T2_24,T2,24,Mdakra,,
+T2_25,T2,25,Kissariat Hay Mohammadi,,
+T2_26,T2,26,Carrières Centrales,,
+T2_27,T2,27,Dar Lamane,,
+T2_28,T2,28,Al Wifaq,,
+T2_29,T2,29,Al Aman,,
+T2_30,T2,30,Préfecture d'Aïn Sebaâ,,
+T2_31,T2,31,Gare d'Aïn Sebaâ,,
+T2_32,T2,32,Abou Dhar Al Ghifari,,
+T2_33,T2,33,Sidi Bernoussi,33.6101,-7.5098
+T3_1,T3,1,Gare Casa-Port,33.5983,-7.6120
+T3_2,T3,2,Mohammed Smiha,,
+T3_3,T3,3,Place de la Victoire,,
+T3_4,T3,4,Mohammed Zerktouni,,
+T3_5,T3,5,Habous,,
+T3_6,T3,6,Garage Allal,,
+T3_7,T3,7,Derb Tolba,,
+T3_8,T3,8,Derb Chorfa,,
+T3_9,T3,9,Abou Chouaïb Doukkali,,
+T3_10,T3,10,Afriquia,,
+T3_11,T3,11,Dar Attouzani,,
+T3_12,T3,12,Boulevard Mohammed VI,,
+T3_13,T3,13,6 Novembre,,
+T3_14,T3,14,Abdessalam Ennaciri,,
+T3_15,T3,15,Jardin Alesco,,
+T3_16,T3,16,Hay Lalla Meriem,,
+T3_17,T3,17,Idriss El Allam – El Harti,,
+T3_18,T3,18,Abdelkader Essahraoui,,
+T3_19,T3,19,10 Mars,,
+T3_20,T3,20,Hay Al Wahda,33.5447,-7.5489
+T4_1,T4,1,Parc de la Ligue Arabe,33.5881,-7.6221
+T4_2,T4,2,Mers Sultan,,
+T4_3,T4,3,Jaber Ibn Hayane,,
+T4_4,T4,4,La Gironde,,
+T4_5,T4,5,Ifni,,
+T4_6,T4,6,Aïn Borja,,
+T4_7,T4,7,Gare Ouled Ziane,,
+T4_8,T4,8,Hay Tissir,,
+T4_9,T4,9,Jardin Chtaïba,,
+T4_10,T4,10,Boulevard du Nil,,
+T4_11,T4,11,Hay Assalama,,
+T4_12,T4,12,Mohammed Bouziane,,
+T4_13,T4,13,Idriss El Allam – El Harti,,
+T4_14,T4,14,Hay El Falah,,
+T4_15,T4,15,Faculté Ben M'Sick,,
+T4_16,T4,16,Mohammed Joudar,,
+T4_17,T4,17,Moulay Rachid,,
+T4_18,T4,18,Zone Industrielle,33.5704,-7.5248
+T4_19,T4,19,Mohammed Erradi,33.5692,-7.5182
